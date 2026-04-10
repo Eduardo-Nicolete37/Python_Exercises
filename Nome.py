@@ -1,0 +1,5 @@
+print ("Olá! Qual o seu nome?")
+name = input(str())
+print ("Olá", name)
+print (f"Olá {name}!")
+print ("Olá {}!".format(name))
